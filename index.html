@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D2 - Clubs</title>
+
+    <!-- PyScript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Chango&family=Chewy&family=Sour+Gummy:wght@400..700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Body and background */
+        body {
+            font-family: "Sour Gummy", cursive, sans-serif;
+            background-image: url(https://i.pinimg.com/1200x/89/7d/63/897d6330c13666cb81f99e269e4baaaa.jpg);
+            background-position: center;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #660B05;
+            color: white;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+        nav h2 {
+            font-family: "Chango", cursive;
+            font-size: 24px;
+            margin: 0;
+        }
+        nav .links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+        nav .links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Banner */
+        .banner {
+            background-color: #A31D1D;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 30px;
+        }
+        .banner h1 {
+            font-family: "Chewy", cursive;
+            font-size: 42px;
+            margin: 0;
+        }
+
+        /* Main container */
+        .container {
+            background-color: #ffffffcc; /* semi-transparent */
+            max-width: 850px;
+            margin: 0 auto 40px auto;
+            padding: 30px 25px;
+            border-radius: 25px;
+            box-shadow: 6px 6px 20px rgba(0,0,0,0.25);
+        }
+
+        /* Output blocks */
+        .output-block {
+            background-color: #fff;
+            padding: 18px 20px;
+            margin-bottom: 20px;
+            border-left: 6px solid #A31D1D;
+            border-radius: 12px;
+            font-size: 18px;
+            box-shadow: 3px 3px 12px rgba(0,0,0,0.15);
+            transition: transform 0.2s;
+        }
+        .output-block:hover {
+            transform: translateY(-2px);
+            box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+        }
+        .output-title {
+            font-weight: bold;
+            color: #660B05;
+            margin-bottom: 8px;
+        }
+        .output-content {
+            color: #333;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .banner h1 { font-size: 32px; }
+            nav { flex-direction: column; text-align: center; }
+            nav .links { margin-top: 10px; }
+        }
+        @media (max-width: 480px) {
+            .container { padding: 20px 15px; border-radius: 15px; }
+            .banner h1 { font-size: 28px; }
+            .output-block { font-size: 16px; padding: 15px; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <h2>🥄 Silver Spoon</h2>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="order-here.html">Order Now</a>
+            <a href="contact-us.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <div class="banner">
+        <h1>Club Skibidi Toilet</h1>
+    </div>
+
+    <!-- Container -->
+    <div class="container" id="output"></div>
+
+    <!-- PyScript -->
+    <py-script src="main.py"></py-script>
+</body>
+</html>
